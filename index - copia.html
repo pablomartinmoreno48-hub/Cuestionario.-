@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Cuestionario aleatorio</title>
+  <script>
+    window.onload = function() {
+      const cuestionarios = [
+        "https://forms.office.com/e/E3L7E59FCm",
+        "https://forms.office.com/e/EzhD0KiwZ5",
+        "https://forms.office.com/e/5uXKHDGXx8"
+      ];
+      const elegido = cuestionarios[Math.floor(Math.random() * cuestionarios.length)];
+      window.location.href = elegido;
+    };
+  </script>
+</head>
+<body>
+  <p>Redirigiendo al cuestionario...</p>
+</body>
+</html>
